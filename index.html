@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5eee8">
+    <title>A Letter For You</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="bg-orb orb-a"></div>
+<div class="bg-orb orb-b"></div>
+
+<header class="topbar">
+    <div class="brand">a little something ♡</div>
+    <div class="top-note">A note meant just for you</div>
+</header>
+
+<main>
+
+<section class="hero">
+
+    <div class="kicker">A small note · A big feeling</div>
+
+    <h1>
+        Some things are<br>
+        <em>better written.</em>
+    </h1>
+
+    <p class="hero-sub">
+        I wanted to tell you something, but I thought
+        you deserved more than an ordinary message.
+        So, here's a little letter.
+    </p>
+
+    <button class="envelope-button" id="envelope"
+        aria-label="Open your letter">
+
+        <div class="envelope">
+            <div class="env-base"></div>
+            <div class="env-back"></div>
+
+            <div class="env-letter">
+                for your eyes only ♡
+            </div>
+
+            <div class="env-front"></div>
+            <div class="env-fold"></div>
+
+            <div class="wax">♡</div>
+        </div>
+
+    </button>
+
+    <div class="tap" id="tapText">
+        Tap the envelope to open
+    </div>
+
+    <div class="scroll-mark">
+        A moment made for you
+    </div>
+
+</section>
+
+
+<section id="story">
+
+    <article class="letter-card">
+
+        <div class="letter-inner">
+
+            <div class="letter-meta">
+                <span>A personal letter</span>
+                <span>WITH CARE · ALWAYS</span>
+            </div>
+
+            <h2 class="letter-heading">
+                Dear <em id="recipientName">you</em>,
+            </h2>
+
+            <div class="message" id="message"></div>
+
+            <div class="signoff" id="signoff"></div>
+
+            <div class="divider-ornament">
+                ✳ &nbsp; ♡ &nbsp; ✳
+            </div>
+
+            <div class="closing" id="closing">
+
+                <h2>One last little thing.</h2>
+
+                <p>
+                    Whatever happens after this,
+                    I hope you know that being honest
+                    with you was worth the little bit
+                    of courage it took.
+                </p>
+
+                <button class="last-button" id="surpriseButton">
+                    Open your final surprise
+                </button>
+
+                <div class="last-surprise" id="lastSurprise">
+                    You make ordinary days feel a
+                    little more special. ♡
+                </div>
+
+            </div>
+
+        </div>
+
+    </article>
+
+
+    <section class="gallery" id="gallery">
+
+        <div class="divider-ornament">
+            ✧ &nbsp; ✧ &nbsp; ✧
+        </div>
+
+        <div class="section-label">
+            A few little memories
+        </div>
+
+        <div class="gallery-grid">
+
+            <figure class="photo" style="--tilt:-3deg">
+                <div class="photo-placeholder" id="ph1">
+                    Stolen Photo of Us.<br>
+                </div>
+                <img src="VilRai.JPG"
+                    alt="A shared memory" hidden
+                    onerror="this.hidden=true"
+                    onload="this.hidden=false;document.getElementById('ph1').hidden=true">
+                <figcaption>one of my favorites</figcaption>
+            </figure>
+
+            <figure class="photo" style="--tilt:2deg">
+                <div class="photo-placeholder" id="ph2">
+                    My favorite photo of you.<br>
+                </div>
+                <img src="Rai1.jpg"
+                    alt="A shared memory" hidden
+                    onerror="this.hidden=true"
+                    onload="this.hidden=false;document.getElementById('ph2').hidden=true">
+                <figcaption>a photo worth keeping</figcaption>
+            </figure>
+
+            <figure class="photo" style="--tilt:-1deg">
+                <div class="photo-placeholder" id="ph3">
+                    Pretty Rai, As always<br>
+                </div>
+                <img src="Rai2.jpg"
+                    alt="A shared memory" hidden
+                    onerror="this.hidden=true"
+                    onload="this.hidden=false;document.getElementById('ph3').hidden=true">
+                <figcaption>a photo of pretty Rai.</figcaption>
+            </figure>
+
+        </div>
+
+    </section>
+
+
+    <section class="answer-area" id="answerArea">
+
+        <h3>Can I ask you something?</h3>
+
+        <p>
+            You don't need to answer right away.
+            Take all the time you need.
+            Whatever you feel, I'll respect it.
+        </p>
+
+        <div class="answers">
+
+            <button class="answer"
+                data-answer="That makes me happy. Let's take things one step at a time. ♡">
+                I feel the same ♡
+            </button>
+
+            <button class="answer"
+                data-answer="Of course. Take all the time you need. There's no pressure.">
+                I need some time
+            </button>
+
+            <button class="answer"
+                data-answer="Thank you for being honest. I respect how you feel, and I still value you.">
+                I see you as a friend
+            </button>
+
+        </div>
+
+        <div class="answer-result" id="answerResult"></div>
+
+    </section>
+
+</section>
+
+</main>
+
+<footer>
+    Made with thought, patience, and a little courage
+</footer>
+
+
+<div class="audio-pill" id="audioPill">
+
+    <button class="audio-btn" id="audioToggle">
+        Ⅱ
+    </button>
+
+    <div class="audio-info">
+        <span id="trackName">A song for this moment</span>
+        <small>Now playing · just for you</small>
+    </div>
+
+</div>
+
+<audio id="audio" src="Hiwaga.mp3" preload="none" loop></audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
